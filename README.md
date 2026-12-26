@@ -1,7 +1,4 @@
 # Thesis-supplementary-files
-Plasmid maps, sequencing verification, and plate reader data supporting the Master's thesis.
-# Thesis Supplementary Files
-
 This repository contains the annotated plasmid maps, sequence-validation files, and plate reader assay data supporting the Master's thesis (inducible promoter characterization and multigene construct assembly in yeast).
 
 ## Directory Structure
